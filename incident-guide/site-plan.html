@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Project plan for a cybersecurity incident response guide."
+    >
+    <meta name="author" content="Jouvens Etienne">
+    <title>Incident Response Guide Project Plan</title>
+    <link rel="stylesheet" href="styles/site-plan.css">
+</head>
+
+<body>
+    <header>
+        <img
+            src="images/incident-guide-logo.png"
+            alt="Incident Response Guide logo"
+        >
+        <div>
+            <h1>Incident Response Guide</h1>
+            <p>Project Plan</p>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Purpose</h2>
+            <p>
+                This website will help people know what to do when they face a
+                common cybersecurity problem. It will give simple response
+                steps for problems such as phishing emails, malware,
+                suspicious logins, and lost devices.
+            </p>
+        </section>
+
+        <section>
+            <h2>Audience</h2>
+            <p>
+                The site is for students, employees, and other people who do
+                not have much cybersecurity experience. The instructions will
+                be short and easy to follow.
+            </p>
+        </section>
+
+        <section>
+            <h2>Dynamic Elements</h2>
+            <p>
+                I will use JavaScript to create the incident cards from a list
+                of objects. Users can search for a problem and filter the cards
+                by category. JavaScript will respond when a user types, changes
+                the filter, or clicks a card. I plan to use functions,
+                conditional statements, <code>filter()</code>, and
+                <code>forEach()</code>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Logo</h2>
+            <img
+                class="large-logo"
+                src="images/incident-guide-logo.png"
+                alt="Blue cybersecurity shield with a check mark"
+            >
+        </section>
+
+        <section>
+            <h2>Colors and Fonts</h2>
+
+            <div class="color-list">
+                <div class="color primary">
+                    #0B1F33<br>Dark Navy
+                </div>
+
+                <div class="color secondary">
+                    #146C94<br>Blue
+                </div>
+
+                <div class="color light">
+                    #AFD3E2<br>Light Blue
+                </div>
+
+                <div class="color gold">
+                    #F4B942<br>Gold
+                </div>
+            </div>
+
+            <p><strong>Headings:</strong> Roboto</p>
+            <p><strong>Paragraphs:</strong> Open Sans</p>
+        </section>
+
+        <section>
+            <h2>Planned Content</h2>
+
+            <h3>Home Page</h3>
+            <p>
+                <strong>Heading:</strong>
+                What Cybersecurity Problem Are You Facing?
+            </p>
+
+            <p>
+                Choose a category or search for a problem. Each incident card
+                will have a picture, short explanation, and a button to view
+                the response steps.
+            </p>
+
+            <h3>Incident Page</h3>
+            <p>
+                <strong>Example heading:</strong>
+                How to Respond to a Phishing Email
+            </p>
+
+            <p>
+                Do not click links or open attachments. Report the message,
+                delete it, and change your password if you entered information
+                on a suspicious page. The page will also list warning signs
+                and additional safety tips.
+            </p>
+        </section>
+
+        <section>
+            <h2>Pseudocode</h2>
+
+            <pre><code>Create an array of incident objects
+
+Create a function to display the incident cards
+    Clear the cards already on the page
+    Use forEach to display each incident
+
+Create a function to filter the incidents
+    Get the search text and selected category
+    If the category is All, keep every category
+    Otherwise, keep incidents that match the category
+    Use filter to keep incidents that match the search
+    Display the matching incidents
+
+Listen for typing in the search box
+Listen for changes to the category menu
+Listen for clicks on the incident buttons
+
+When an incident button is clicked
+    Save which incident was selected
+    Open the incident details page
+    Display the selected incident information</code></pre>
+        </section>
+
+        <section>
+            <h2>Wireframes</h2>
+
+            <h3>Home Page</h3>
+            <p>
+                The home page will have the logo, introduction, search box,
+                category menu, and incident cards.
+            </p>
+
+            <p>
+                <a
+                    href="https://wireframe.cc/WdDikO"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    View Home Page Wireframe
+                </a>
+            </p>
+
+            <h3>Incident Details Page</h3>
+            <p>
+                The second page will show the incident image, warning signs,
+                response steps, and a button to return home.
+            </p>
+
+            <p>
+                <a
+                    href="https://wireframe.cc/V2hxD3"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    View Incident Details Wireframe
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Jouvens Etienne | WDD 131</p>
+    </footer>
+</body>
+</html>

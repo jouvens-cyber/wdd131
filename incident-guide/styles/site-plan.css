@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans&family=Roboto:wght@500;700&display=swap");
+
+:root {
+    --navy: #0b1f33;
+    --blue: #146c94;
+    --light-blue: #afd3e2;
+    --gold: #f4b942;
+    --page-background: #f5f7f9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+    background-color: var(--page-background);
+    color: #182430;
+    font-family: "Open Sans", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    color: white;
+    background-color: var(--navy);
+}
+
+header img {
+    width: 70px;
+}
+
+header h1,
+header p {
+    margin: 0;
+}
+
+header h1 {
+    color: white;
+}
+
+main {
+    padding: 1rem;
+    background-color: white;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Roboto, Arial, sans-serif;
+    color: var(--navy);
+}
+
+h2 {
+    padding-bottom: 0.35rem;
+    border-bottom: 3px solid var(--blue);
+}
+
+.large-logo {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    margin: 1rem auto;
+}
+
+.color-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.color {
+    padding: 1rem 0.5rem;
+    border: 1px solid #687786;
+    text-align: center;
+}
+
+.primary,
+.secondary {
+    color: white;
+}
+
+.primary {
+    background-color: var(--navy);
+}
+
+.secondary {
+    background-color: var(--blue);
+}
+
+.light {
+    background-color: var(--light-blue);
+}
+
+.gold {
+    background-color: var(--gold);
+}
+
+pre {
+    padding: 1rem;
+    overflow-x: auto;
+    border-left: 4px solid var(--blue);
+    background-color: #edf3f6;
+    white-space: pre-wrap;
+}
+
+
+footer {
+    padding: 1rem;
+    color: white;
+    background-color: var(--navy);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media screen and (min-width: 650px) {
+    body {
+        padding: 2rem;
+        font-size: 18px;
+    }
+
+    main {
+        padding: 2rem 3rem;
+    }
+
+    .color-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
