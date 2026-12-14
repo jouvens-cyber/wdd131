@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Simple response steps for common cybersecurity incidents."
+    >
+
+    <meta name="author" content="Jouvens Etienne">
+
+    <title>Incident Response Guide</title>
+
+    <link rel="stylesheet" href="styles/incident-guide.css">
+    <script src="scripts/incident-guide.js" defer></script>
+</head>
+
+<body>
+    <!-- This helps keyboard users skip the header. -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Website header and navigation -->
+    <header>
+        <a class="logo" href="index.html">
+            <img
+                src="images/incident-guide-logo.png"
+                alt=""
+                width="60"
+                height="60"
+            >
+
+            <span>Incident Response Guide</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="#incidents">Incidents</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Main introduction -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="intro-label">
+                    Cybersecurity help made simple
+                </p>
+
+                <h1>What Cybersecurity Problem Are You Facing?</h1>
+
+                <p>
+                    Find simple instructions for common cybersecurity problems.
+                    Choose an incident below to learn the warning signs and the
+                    first steps you should take.
+                </p>
+
+                <a class="button" href="#incidents">
+                    View Incidents
+                </a>
+            </div>
+
+            <img
+                class="hero-image"
+                src="images/incident-guide-logo.png"
+                alt="Cybersecurity shield with a check mark"
+                width="350"
+                height="350"
+            >
+        </section>
+
+        <!-- Search, filter, and incident cards -->
+        <section id="incidents" class="incident-section">
+            <div class="section-heading">
+                <p class="intro-label">
+                    Incident Finder
+                </p>
+
+                <h2>Find an Incident</h2>
+
+                <p>
+                    Search for a cybersecurity problem or select a category.
+                </p>
+            </div>
+
+            <div class="filters">
+                <div class="form-field">
+                    <label for="search">
+                        Search for a problem
+                    </label>
+
+                    <input
+                        type="search"
+                        id="search"
+                        name="search"
+                        placeholder="Example: phishing"
+                        aria-controls="incident-grid"
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="category">
+                        Choose a category
+                    </label>
+
+                    <select
+                        id="category"
+                        name="category"
+                        aria-controls="incident-grid"
+                    >
+                        <option value="all">All Categories</option>
+                        <option value="email">Email</option>
+                        <option value="account">Account</option>
+                        <option value="device">Device</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- JavaScript updates this message. -->
+            <p
+                id="results-message"
+                class="results-message"
+                aria-live="polite"
+            ></p>
+
+            <!-- JavaScript adds the incident cards here. -->
+            <div
+                id="incident-grid"
+                class="incident-grid"
+            ></div>
+        </section>
+
+        <!-- Information about the website -->
+        <section id="about" class="about-section">
+            <h2>About This Guide</h2>
+
+            <p>
+                This website is for students, employees, and other people who
+                do not have much cybersecurity experience. The instructions
+                are short and easy to follow.
+            </p>
+
+            <p>
+                If the problem involves a school or work account, you should
+                also contact the correct IT support or security team.
+            </p>
+        </section>
+
+        <!-- This modal opens when an incident card is clicked. -->
+        <dialog
+            id="incident-modal"
+            aria-labelledby="modal-title"
+        >
+            <div class="modal-content">
+                <button
+                    id="close-modal"
+                    class="close-button"
+                    type="button"
+                    aria-label="Close incident details"
+                >
+                    &times;
+                </button>
+
+                <img
+                    id="modal-image"
+                    src="images/incident-guide-logo.png"
+                    alt="Cybersecurity incident"
+                    width="600"
+                    height="600"
+                    loading="lazy"
+                >
+
+                <p
+                    id="modal-category"
+                    class="category"
+                ></p>
+
+                <h2 id="modal-title">
+                    Incident Details
+                </h2>
+
+                <p id="modal-description"></p>
+
+                <section class="modal-section">
+                    <h3>Warning Signs</h3>
+                    <ul id="modal-warnings"></ul>
+                </section>
+
+                <section class="modal-section">
+                    <h3>Response Steps</h3>
+                    <ol id="modal-steps"></ol>
+                </section>
+            </div>
+        </dialog>
+    </main>
+
+    <!-- Website footer -->
+    <footer>
+        <p>
+            &copy;
+            <span id="current-year">2026</span>
+            Jouvens Etienne | WDD 131
+        </p>
+
+        <p>
+            This guide provides general cybersecurity information.
+        </p>
+    </footer>
+</body>
+</html>
